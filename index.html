@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SwiftTrack Courier Demo</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            padding:0;
+        }
+        header{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+        nav{
+            background:#0055aa;
+            padding:10px;
+            text-align:center;
+        }
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+        }
+        .hero{
+            padding:60px;
+            text-align:center;
+            background:#f4f4f4;
+        }
+        .tracking{
+            padding:30px;
+            text-align:center;
+        }
+        input{
+            padding:10px;
+            width:250px;
+        }
+        button{
+            padding:10px 20px;
+            background:#003366;
+            color:white;
+            border:none;
+        }
+        footer{
+            background:#003366;
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SwiftTrack Courier</h1>
+    <p>Demo Courier Website</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Track Parcel</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="hero">
+    <h2>Fast & Reliable Delivery</h2>
+    <p>This website is for demonstration purposes only.</p>
+</div>
+
+<div class="tracking">
+    <h3>Track Your Parcel</h3>
+    <input type="text" id="track" placeholder="Enter Tracking Number">
+    <button onclick="trackParcel()">Track</button>
+    <p id="result"></p>
+</div>
+
+<footer>
+    <p>© 2026 SwiftTrack Courier Demo</p>
+</footer>
+
+<script>
+function trackParcel(){
+    let num = document.getElementById("track").value;
+    if(num){
+        document.getElementById("result").innerHTML =
+        "Demo Result: Parcel is currently in transit.";
+    }
+}
+</script>
+
+</body>
+</html>
